@@ -39,6 +39,13 @@ ModoFix es el servicio técnico de Moisés Salgado: computadores, notebooks y ce
 - Reemplazó a la llama de MotionSites (nov. 2026). Sus videos siguen en `assets/video/` sin usarse, por si se quiere volver atrás.
 - Delante va el dibujo del notebook y celular desarmados (las piezas muestran nombre y precio).
 
+## Antes y después (dic. 2026)
+
+- Sección `#trabajos` del inicio, entre Servicios y Opiniones (sin enlace en el menú de arriba, por decisión de Moisés). La arma `trabajos_html()` en `fuente/build.py`; estilos al final de `site-extra.css`; el deslizador y la carga del video están al final de `app.src.js`.
+- Trabajo real: notebook Dell con la pantalla **quebrada que no funcionaba** (no «rayada»); Moisés le cambió la pantalla. Fotos editadas con ChatGPT (fondo de estudio con los colores de la marca) en `assets/img/trabajos/`; video horizontal de 12 s en bucle en `assets/video/pantalla-notebook.mp4/.webm` con póster. El video baja solo cuando la sección se ve, y con «reducir movimiento» no se reproduce solo.
+- El cambio de pantalla de notebook no está en la lista de servicios con precio: la sección no muestra precio y el botón es «Consultar por WhatsApp».
+- Originales de los videos (también la versión vertical para Reels/Estados) en el OneDrive de Moisés: `Escritorio\Video para modofix`.
+
 ## Opiniones
 
 - Se publican al instante en la planilla de Google «Opiniones modofix.cl» (cuenta moises99.salgado@gmail.com), pestaña «Opiniones»: Fecha | Nombre | Estrellas | Comentario | Publicada | Id. Para quitar una, se desmarca «Publicada» o se borra la fila.

@@ -644,4 +644,33 @@
         });
     });
   }
+
+  /* ---------- antes y después: deslizador y video que se carga solo al verlo ---------- */
+  $$('[data-ba]').forEach((ba) => {
+    const range = $('.mf-ba__range', ba);
+    const set = () => ba.style.setProperty('--pos', range.value + '%');
+    range.addEventListener('input', set);
+    set();
+  });
+  const advideo = $('[data-advideo]');
+  if (advideo) {
+    let loaded = false;
+    const load = () => {
+      if (loaded) return;
+      loaded = true;
+      $$('source[data-src]', advideo).forEach((s) => { s.src = s.dataset.src; });
+      advideo.load();
+    };
+    if (reduce.matches || !('IntersectionObserver' in window)) {
+      // sin movimiento automático: se ve el póster y el video baja solo si la persona aprieta play (preload="none")
+      load();
+      if (reduce.matches) advideo.controls = true;
+      else advideo.play().catch(() => {});
+    } else {
+      new IntersectionObserver((es) => {
+        const on = es[es.length - 1].isIntersecting;
+        if (on) { load(); advideo.play().catch(() => {}); } else if (loaded) { advideo.pause(); }
+      }, { rootMargin: '200px 0px' }).observe(advideo);
+    }
+  }
 })();

@@ -213,8 +213,41 @@ def ld_json():
     return out
 
 
+def trabajos_html():
+    """Antes y después de un trabajo real (fotos y video en assets/img/trabajos y assets/video)."""
+    wa = E(wa_link('Hola ModoFix, necesito cambiar la pantalla de mi notebook.'))
+    return f'''  <section class="mf-ad" id="trabajos" aria-labelledby="mf-ad-h">
+    <div class="mf-wrap">
+      <div class="mf-ad__head">
+        <p class="mf-ad__eyebrow">Trabajo real</p>
+        <h2 class="mf-h2" id="mf-ad-h">Antes y después</h2>
+        <p class="mf-ad__p">Este notebook Dell llegó con la pantalla quebrada y sin funcionar. Le cambiamos la pantalla por una nueva. Arrastra la línea para comparar.</p>
+      </div>
+      <div class="mf-ad__grid">
+        <figure class="mf-ad__card mf-ba" data-ba>
+          <img src="assets/img/trabajos/pantalla-notebook-antes.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Antes: notebook Dell abierto sin pantalla, con la pantalla quebrada desmontada al lado">
+          <img class="mf-ba__after" src="assets/img/trabajos/pantalla-notebook-despues.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Después: el mismo notebook con la pantalla nueva encendida">
+          <span class="mf-ba__tag" aria-hidden="true">Antes</span>
+          <span class="mf-ba__tag mf-ba__tag--after" aria-hidden="true">Después</span>
+          <span class="mf-ba__line" aria-hidden="true"><span class="mf-ba__knob"></span></span>
+          <input class="mf-ba__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después">
+        </figure>
+        <figure class="mf-ad__card mf-ad__video">
+          <video data-advideo muted loop playsinline preload="none" poster="assets/video/pantalla-notebook-poster.jpg" width="1280" height="720" aria-label="Video del cambio de pantalla: antes y después">
+            <source data-src="assets/video/pantalla-notebook.webm" type="video/webm">
+            <source data-src="assets/video/pantalla-notebook.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+      <a class="mf-btn mf-btn--teal mf-ad__cta" href="{wa}" target="_blank" rel="noopener">{G.CHAT_SVG}Consultar por WhatsApp</a>
+    </div>
+  </section>
+
+'''
+
+
 def faq_html():
-    items = ''.join(f'<details class="mf-faq__item"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
+    items =''.join(f'<details class="mf-faq__item"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
     return f'''  <section class="mf-faq" id="preguntas" aria-labelledby="mf-faq-h">
     <div class="mf-wrap mf-faq__in">
       <div>
@@ -541,7 +574,7 @@ def index():
     </div>
   </section>
 
-  <section class="mf-ops" id="opiniones" aria-labelledby="mf-ops-h">
+{trabajos_html()}  <section class="mf-ops" id="opiniones" aria-labelledby="mf-ops-h">
     <div class="mf-wrap mf-ops__in">
       <div class="mf-ops__head">
         <h2 class="mf-h2" id="mf-ops-h">¿Cómo te fue con tu equipo?</h2>
