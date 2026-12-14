@@ -4,7 +4,7 @@ Este archivo guarda el contexto de trabajo de modofix.cl para retomarlo en cualq
 
 ## Qué es
 
-ModoFix es el servicio técnico de Moisés Salgado: computadores, notebooks y celulares (formateo, instalaciones, limpieza, SSD/RAM, cambio de pantalla de celular). Atiende por WhatsApp (+56 9 7601 3705) o directo en Las Lengas 290, San Pedro de la Paz (Concepción). Correo: moises99.salgado@gmail.com. No quiere publicar horario de atención.
+ModoFix es el servicio técnico de Moisés Salgado: computadores, notebooks y celulares (formateo, instalaciones, limpieza, SSD/RAM, armado de PC, cambio de pantalla de celular). Atiende por WhatsApp (+56 9 7601 3705) o directo en Las Lengas 290, San Pedro de la Paz (Concepción). Correo: moises99.salgado@gmail.com. No quiere publicar horario de atención.
 
 ## Reglas de trabajo
 
@@ -28,7 +28,7 @@ ModoFix es el servicio técnico de Moisés Salgado: computadores, notebooks y ce
   - `app.src.js`: script del sitio (buscador de servicios, mensaje de WhatsApp, el robot de la portada, opiniones).
   - `robot.svg`: dibujo del robot de la portada, por capas (`data-rb`), que `build.py` inserta en el HTML.
   - `site-extra.css`: estilos propios encima del diseño base `diseno/pro/css/pro-2c.css`.
-  - `diseno/`: lista de servicios y precios (`gen.py`) y el diseño base de donde salen los estilos y el dibujo del despiece.
+  - `diseno/`: lista de servicios y precios (`gen.py`; al agregar o quitar servicios, ajustar también el conteo por categoría y el mapa `PART` en `diseno/pro/gen_pro.py`; el total del buscador se calcula solo) y el diseño base de donde salen los estilos y el dibujo del despiece.
   - `test.js` y `test-opiniones.js`: pruebas con Puppeteer contra un servidor local (puertos 8766 con soporte de rangos y 8765).
   - `make_video.sh`: cómo se recoloreó el video antiguo del planeta (ya no se usa).
 - `fuente/` está bloqueada en `robots.txt` para que Google no la muestre.
