@@ -21,6 +21,9 @@ OPINIONES_URL = 'https://script.google.com/macros/s/AKfycbzPN9hPIutGYqkovH_TmDwB
 STAR = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8l2.84 5.76 6.36.92-4.6 4.48 1.08 6.33L12 17.3l-5.68 2.99 1.08-6.33-4.6-4.48 6.36-.92z"></path></svg>'
 
 
+TOTAL = sum(len(c[2]) for c in G.CATS)
+
+
 def fmt(n):
     return '$' + f'{n:,}'.replace(',', '.')
 
@@ -83,7 +86,7 @@ def services():
 
 
 def scopes():
-    b = ['<button class="mf-scope" type="button" aria-pressed="true" data-scope="all">Todo<span>19</span></button>']
+    b = [f'<button class="mf-scope" type="button" aria-pressed="true" data-scope="all">Todo<span>{TOTAL}</span></button>']
     for cid, cname, items in G.CATS:
         b.append(f'<button class="mf-scope" type="button" aria-pressed="false" data-scope="{cid}">{E(cname)}<span>{len(items)}</span></button>')
     return ''.join(b)
@@ -163,7 +166,7 @@ FAQ = [
      'Según lo que tenga, puede bastar la optimización ($12.990), la ampliación de memoria RAM ($4.990) o pasar a un disco sólido SSD '
      '($4.990 la instalación, o $14.990 con el traspaso de tus datos al disco nuevo).'),
     ('Mi notebook se calienta y se apaga solo, ¿qué hago?',
-     'Suele ser polvo acumulado o pasta térmica seca. La limpieza interna con cambio de pasta térmica cuesta $14.990: '
+     'Suele ser polvo acumulado o pasta térmica seca. La limpieza interna con cambio de pasta térmica cuesta $19.990: '
      'limpiamos los componentes y cambiamos la pasta térmica de la CPU y el thermal putty.'),
     ('¿Dónde están y cómo pido un servicio?',
      'Estamos en Las Lengas 290, San Pedro de la Paz, al otro lado del Biobío desde Concepción. '
@@ -341,9 +344,9 @@ PAGES = [
          wa='Hola ModoFix, quiero cambiar la pantalla de mi celular. Marca y modelo: '),
     dict(slug='limpieza-pasta-termica', short='Limpieza y pasta térmica',
          title='Limpieza y pasta térmica de notebook en San Pedro de la Paz',
-         desc='Limpieza interna y cambio de pasta térmica para notebook y PC en San Pedro de la Paz por $14.990. Consulta por WhatsApp.',
+         desc='Limpieza interna y cambio de pasta térmica para notebook y PC en San Pedro de la Paz por $19.990. Consulta por WhatsApp.',
          h1='Limpieza y cambio de pasta térmica en San Pedro de la Paz',
-         lead='Limpiamos por dentro tu notebook o computador y cambiamos la pasta térmica, por $14.990.',
+         lead='Limpiamos por dentro tu notebook o computador y cambiamos la pasta térmica, por $19.990.',
          main=['limpieza'],
          when=['El notebook se calienta mucho o quema al tocarlo.', 'El ventilador suena fuerte todo el rato.',
                'El equipo se apaga solo o se pone lento después de un rato de uso.'],
@@ -525,7 +528,7 @@ def index():
     <div class="mf-wrap">
       <div class="mf-svcs__head">
         <h2 class="mf-h2" id="mf-svcs-h">Servicios y precios</h2>
-        <p class="mf-svcs__p">Escribe lo que le pasa a tu equipo o filtra por categoría. Los 19 servicios tienen su precio base a la vista.</p>
+        <p class="mf-svcs__p">Escribe lo que le pasa a tu equipo o filtra por categoría. Los {TOTAL} servicios tienen su precio base a la vista.</p>
       </div>
       <div class="mf-work">
         <div class="mf-main">
@@ -545,7 +548,7 @@ def index():
                 <button class="mf-empty__btn" type="button" data-add-diag>Agregar Diagnóstico PC y Notebook, $9.990</button>
               </div>
               <ul class="mf-boot" data-boot hidden aria-hidden="true">
-                <li class="mf-boot__line"><span class="mf-boot__icon"></span>Servicios cargados<b>19</b></li>
+                <li class="mf-boot__line"><span class="mf-boot__icon"></span>Servicios cargados<b>{TOTAL}</b></li>
                 <li class="mf-boot__line"><span class="mf-boot__icon"></span>Categorías<b>3</b></li>
                 <li class="mf-boot__line"><span class="mf-boot__icon"></span>Mensajes a<b>+56 9 7601 3705</b></li>
               </ul>
@@ -554,7 +557,7 @@ def index():
               <span class="mf-foot__k"><span class="mf-kbd">↑</span><span class="mf-kbd">↓</span>moverte</span>
               <span class="mf-foot__k"><span class="mf-kbd">Enter</span>agregar o quitar</span>
               <span class="mf-foot__k"><span class="mf-kbd">Esc</span>borrar</span>
-              <span class="mf-foot__count" data-count aria-live="polite">19 de 19 servicios</span>
+              <span class="mf-foot__count" data-count aria-live="polite">{TOTAL} de {TOTAL} servicios</span>
             </div>
           </div>
           <div class="mf-try"><span>Prueba con</span>{TRY_HTML}</div>

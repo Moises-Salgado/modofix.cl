@@ -12,7 +12,7 @@
 
 ### Computadores y notebooks
 - Diagnóstico PC y Notebook: $9.990. Revisión inicial, pruebas básicas e identificación de próximos pasos.
-- Limpieza y cambio de pasta térmica: $14.990. Limpieza interna de componentes, pasta térmica para la CPU y thermal putty.
+- Limpieza y cambio de pasta térmica: $19.990. Limpieza interna de componentes, pasta térmica para la CPU y thermal putty.
 - Optimización PC/Notebook: $12.990. Optimizar rendimiento, gestionar inicio, liberar espacio.
 - Formateo PC + Windows + Programas básicos: $19.990. Instalación limpia + programas básicos (navegador, lector PDF, etc.).
 - Instalación de Windows: $9.990. Instalación limpia, controladores y activación permanente.
@@ -28,6 +28,9 @@
 - Instalación de HDD/SSD con migración de datos: $14.990. Instalación física de disco más traspaso de datos a la nueva unidad.
 - Instalación Dual Boot: $14.990. Creación de arranque de dos sistemas operativos en PC o notebook.
 - Partición de discos: $9.990. Redimensionado y división de unidades de almacenamiento.
+- Armado de PC: $24.990. Armado del computador con tus piezas: procesador, RAM, discos y tarjeta de video en la placa madre y el gabinete, con pasta térmica, orden de cables y prueba de encendido.
+- Pack armado de PC + Windows: $29.990. Armado del computador con tus piezas más instalación limpia de Windows, controladores y activación permanente.
+- Pack armado de PC + Windows + Microsoft 365: $34.990. Armado del computador con tus piezas más instalación de Windows y programas de Microsoft con activación permanente.
 
 ### Celulares
 - Optimización de celular: $9.990. Optimizar rendimiento, revisar almacenamiento, aplicaciones y configuración.
@@ -38,7 +41,7 @@
 ## Páginas por servicio
 - [Formateo de notebook y PC en San Pedro de la Paz](https://modofix.cl/formateo-notebook-pc/): Dejamos tu notebook o computador con Windows recién instalado y los programas básicos listos para usar, por $19.990.
 - [Cambio de pantalla de celular en San Pedro de la Paz](https://modofix.cl/cambio-pantalla-celular/): Cambiamos la pantalla quebrada de tu celular por una completamente nueva, desde $29.990 según el modelo.
-- [Limpieza y cambio de pasta térmica en San Pedro de la Paz](https://modofix.cl/limpieza-pasta-termica/): Limpiamos por dentro tu notebook o computador y cambiamos la pasta térmica, por $14.990.
+- [Limpieza y cambio de pasta térmica en San Pedro de la Paz](https://modofix.cl/limpieza-pasta-termica/): Limpiamos por dentro tu notebook o computador y cambiamos la pasta térmica, por $19.990.
 - [Instalación de disco SSD y memoria RAM en San Pedro de la Paz](https://modofix.cl/disco-ssd-memoria-ram/): Instalamos discos sólidos (SSD), discos duros y memoria RAM en tu notebook o PC, desde $4.990.
 
 ## Opiniones de clientes (publicadas en modofix.cl)
@@ -57,7 +60,7 @@ El cambio de pantalla de celular parte en $29.990 y se cambia la pantalla quebra
 Si no sabes qué tiene, parte con el diagnóstico ($9.990): revisamos el equipo y te decimos qué conviene. Según lo que tenga, puede bastar la optimización ($12.990), la ampliación de memoria RAM ($4.990) o pasar a un disco sólido SSD ($4.990 la instalación, o $14.990 con el traspaso de tus datos al disco nuevo).
 
 ### Mi notebook se calienta y se apaga solo, ¿qué hago?
-Suele ser polvo acumulado o pasta térmica seca. La limpieza interna con cambio de pasta térmica cuesta $14.990: limpiamos los componentes y cambiamos la pasta térmica de la CPU y el thermal putty.
+Suele ser polvo acumulado o pasta térmica seca. La limpieza interna con cambio de pasta térmica cuesta $19.990: limpiamos los componentes y cambiamos la pasta térmica de la CPU y el thermal putty.
 
 ### ¿Dónde están y cómo pido un servicio?
 Estamos en Las Lengas 290, San Pedro de la Paz, al otro lado del Biobío desde Concepción. Puedes escribirnos por WhatsApp al +56 9 7601 3705 o venir directo con tu equipo.

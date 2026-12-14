@@ -8,7 +8,7 @@ WA = 'https://wa.me/56976013705'
 DATA_JS = '''[
       { id: 'computadores', name: 'Computadores y notebooks', items: [
         ['diagnostico', 'Diagnóstico PC y Notebook', 'Revisión inicial, pruebas básicas e identificación de próximos pasos', 9990, false],
-        ['limpieza', 'Limpieza y cambio de pasta térmica', 'Limpieza interna de componentes, pasta térmica para la CPU y thermal putty', 14990, false],
+        ['limpieza', 'Limpieza y cambio de pasta térmica', 'Limpieza interna de componentes, pasta térmica para la CPU y thermal putty', 19990, false],
         ['optimizacion', 'Optimización PC/Notebook', 'Optimizar rendimiento, gestionar inicio, liberar espacio', 12990, false],
         ['formateo', 'Formateo PC + Windows + Programas básicos', 'Instalación limpia + programas básicos (navegador, lector PDF, etc.)', 19990, false],
         ['windows', 'Instalación de Windows', 'Instalación limpia, controladores y activación permanente', 9990, false],
@@ -23,7 +23,10 @@ DATA_JS = '''[
         ['disco', 'Instalación de disco duro (HDD) o disco sólido (SSD)', 'Instalación física de disco duro o disco sólido', 4990, false],
         ['migracion', 'Instalación de HDD/SSD con migración de datos', 'Instalación física de disco más traspaso de datos a la nueva unidad', 14990, false],
         ['dualboot', 'Instalación Dual Boot', 'Creación de arranque de dos sistemas operativos en PC o notebook', 14990, false],
-        ['particion', 'Partición de discos', 'Redimensionado y división de unidades de almacenamiento', 9990, false]
+        ['particion', 'Partición de discos', 'Redimensionado y división de unidades de almacenamiento', 9990, false],
+        ['armado', 'Armado de PC', 'Armado del computador con tus piezas: procesador, RAM, discos y tarjeta de video en la placa madre y el gabinete, con pasta térmica, orden de cables y prueba de encendido', 24990, false],
+        ['armado_windows', 'Pack armado de PC + Windows', 'Armado del computador con tus piezas más instalación limpia de Windows, controladores y activación permanente', 29990, false],
+        ['armado_pack', 'Pack armado de PC + Windows + Microsoft 365', 'Armado del computador con tus piezas más instalación de Windows y programas de Microsoft con activación permanente', 34990, false]
       ] },
       { id: 'celulares', name: 'Celulares', items: [
         ['optimizacion_celular', 'Optimización de celular', 'Optimizar rendimiento, revisar almacenamiento, aplicaciones y configuración', 9990, false],
@@ -401,7 +404,7 @@ D_BODY = f'''<header class="d-top">
       </div>
       <figure class="d-hero__fig">
         <div class="d-hero__frame"><img class="d-hero__img" src="{U['photo']}" width="800" height="1067" alt="Notebook abierto sobre un mesón de reparación, con el ventilador y los tubos de cobre a la vista"></div>
-        <figcaption class="d-hero__cap"><span>Limpieza y cambio de pasta térmica</span><b>$14.990</b></figcaption>
+        <figcaption class="d-hero__cap"><span>Limpieza y cambio de pasta térmica</span><b>$19.990</b></figcaption>
       </figure>
     </div>
   </section>

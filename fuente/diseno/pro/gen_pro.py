@@ -21,13 +21,14 @@ for block in re.split(r"\{ id: ", _data)[1:]:
     cid, cname = re.match(r"'(\w+)', name: '([^']+)'", block).groups()
     items = [(a, b, c, int(d), e == 'true') for a, b, c, d, e in re.findall(r"\['(\w+)', '([^']+)', '([^']+)', (\d+), (true|false)\]", block)]
     CATS.append((cid, cname, items))
-assert [len(c[2]) for c in CATS] == [9, 6, 4], [len(c[2]) for c in CATS]
+assert [len(c[2]) for c in CATS] == [9, 9, 4], [len(c[2]) for c in CATS]
 
 PART = {
     'diagnostico': 'equipo', 'limpieza': 'cpu', 'optimizacion': 'sistema', 'formateo': 'sistema', 'windows': 'sistema',
     'office': 'sistema', 'pack': 'sistema', 'linux': 'sistema', 'programas': 'sistema', 'ram': 'ram', 'bisagras': 'bisagras',
     'disco': 'disco', 'migracion': 'disco', 'dualboot': 'sistema', 'particion': 'disco', 'optimizacion_celular': 'celular',
     'formateo_celular': 'celular', 'respaldo': 'celular', 'pantalla': 'pantalla',
+    'armado': 'equipo', 'armado_windows': 'equipo', 'armado_pack': 'equipo',
 }
 PARTS = [('equipo', 1, 'Todo el equipo'), ('sistema', 2, 'Sistema y programas'), ('cpu', 3, 'Procesador y disipador'),
          ('ram', 4, 'Memoria RAM'), ('disco', 5, 'Disco HDD o SSD'), ('bisagras', 6, 'Bisagras'),
@@ -421,6 +422,7 @@ SYN = [
     (['celular', 'telefono', 'android', 'iphone', 'movil', 'samsung', 'xiaomi', 'motorola'], ['optimizacion_celular', 'formateo_celular', 'respaldo', 'pantalla']),
     (['dos sistemas', 'dual'], ['dualboot']),
     (['particion', 'dividir'], ['particion']),
+    (['armar', 'armado', 'ensambl', 'placa madre', 'gabinete', 'piezas', 'tarjeta de video'], ['armado', 'armado_windows', 'armado_pack']),
 ]
 STOP = ['mis', 'los', 'las', 'del', 'que', 'una', 'uno', 'unos', 'unas', 'tus', 'por', 'con', 'para', 'esta', 'muy', 'mas', 'hay',
         'tengo', 'tiene', 'quiero', 'necesito', 'hacer', 'como', 'algo', 'equipo', 'servicio', 'favor', 'hola']
